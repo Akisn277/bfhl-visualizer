@@ -44,3 +44,35 @@ This application accepts a list of directed node relationships (e.g., `"A->B"`),
 ---
 
 ## Project Structure
+bfhl-project/
+├── bfhl-frontend/
+├── bfhl-backend/
+
+## API Specification
+
+### Endpoint
+
+
+POST /bfhl
+## How It Works
+
+1. Input is parsed and validated  
+2. Invalid entries and duplicates are filtered out  
+3. A graph is constructed using valid edges  
+4. Root nodes are identified  
+5. Trees are built using depth-first traversal  
+6. Cycles are detected using DFS with recursion tracking  
+7. Depth is calculated for each valid tree  
+8. Summary statistics are generated  
+9. Output is displayed as both JSON and a visual graph  
+
+---
+
+## Running the Project
+
+### Backend
+
+```bash
+cd bfhl-backend
+npm install
+node index.js
